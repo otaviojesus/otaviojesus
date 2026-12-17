@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou o Otavio 👋
 
-<!--
-**otaviojesus/otaviojesus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico de Suporte de Informática no FIEMG-SENAI (desde 2022) e ex-instrutor de
+informática (2016–2021). Minha combinação: **suporte + ensino + segurança**.
 
-Here are some ideas to get you started:
+- 🎓 Tecnólogo em Redes de Computadores · MBA em Segurança da Informação
+- 📚 Engenharia de Software em andamento
+- 🛠️ Suporte N1/N2, redes LAN, implantação de software, impressão 3D (Bambu Lab A1)
+- 🎮 Já ensinei programação com Godot e Scratch
+- 🌱 Estudando: segurança em nuvem (SC-900), IA na educação, inglês técnico
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aqui você vai encontrar automações de suporte, laboratórios de rede/segurança
+e projetos de robótica educacional.
